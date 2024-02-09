@@ -61,7 +61,7 @@ After you unstage the file, to revert the file back to the state it was in befor
 git checkout -- <file>
 ```
 
-[](https://docs.gitlab.com/ee/topics/git/unstage.html)
+[Documentation about upstaging](https://docs.gitlab.com/ee/topics/git/unstage.html)
 
 ## Branches
 
